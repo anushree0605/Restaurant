@@ -1,0 +1,26 @@
+.hero {
+    position: relative;
+}
+
+
+
+.hero img {
+    width: 100%;
+    height: 100vh;
+}
+
+.content {
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    color: white;
+    text-decoration: wavy;
+}
+
+.btn {
+    margin-left: 100px;
+    margin-right: none;
+    color: white;
+    border-color: antiquewhite;
+
+}
